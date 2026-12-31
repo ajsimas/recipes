@@ -1,12 +1,14 @@
 ---
 layout: post
-title:  "French Onion Dip"
-date:   2024-06-13 12:00:00 -0700
+title: "French Onion Dip"
+date: 2024-06-13 12:00:00 -0700
 categories: sides
 tags: recipe
 permalink: /FrenchOnionDip/
 ---
+
 ## Ingredients
+
 - 5 yellow onions, finely chopped
 - 1 stick butter
 - salt
@@ -16,5 +18,9 @@ permalink: /FrenchOnionDip/
 - pepper
 
 ## Steps
-1. Add **butter**, **onions**, and a couple large pinches of **salt** to skillet and set over medium-low heat. Cook, stirring occasionally, until golden and caramelized.
-2. In a bowl, mix **cooled onions**, **sour cream**, **mayonnaise**, **garlic powder**, **pepper**.
+
+1. Add **butter**, **onions**, and a couple large pinches of **salt** to skillet
+   and set over medium-low heat. Cook, stirring occasionally, until golden and
+   caramelized.
+2. In a bowl, mix **cooled onions**, **sour cream**, **mayonnaise**, **garlic
+   powder**, **pepper**.
