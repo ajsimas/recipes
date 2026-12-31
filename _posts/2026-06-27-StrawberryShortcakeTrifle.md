@@ -31,7 +31,7 @@ permalink: /StrawberryShortcakeTrifle/
 - 2.75 cups heavy whipping cream, cold
 - 1.5 cups powdered sugar
 - 1 tbsp vanilla extract
-- 2 lbs strawberries, chopped
+- 2 lb strawberries, chopped
 
 ## Steps
 

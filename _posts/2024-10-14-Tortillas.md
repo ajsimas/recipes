@@ -15,9 +15,9 @@ permalink: /Tortillas/
 
 ## Steps
 
-1. Add flour and salt to stand mixer bowl. Whisk together.
-2. Add butter. Whisk until mixture resembles coarse crumbs.
-3. With the mixer running on low speed, slowly add warm water.
+1. Add **flour** and **salt** to stand mixer bowl. Whisk together.
+2. Add **butter**. Whisk until mixture resembles coarse crumbs.
+3. With the mixer running on low speed, slowly add **warm water**.
 4. Increase the speed to medium and continue mixing for about 5 minutes, or
    until the dough becomes smooth and elastic.
 5. Divide dough using kitchen scale according to the measurements in the table

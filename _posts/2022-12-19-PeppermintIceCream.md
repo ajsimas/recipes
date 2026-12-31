@@ -22,11 +22,11 @@ permalink: /PeppermintIceCream/
    **salt**.
 2. Whisk in **heavy cream**, **milk**, and **peppermint extract**.
 3. Heat the mixture over medium-low heat, whisking periodically, until the
-   mixture is 170°F.
+   mixture is 170° F.
 4. Transfer the mixture through a fine-mesh sieve into your ice cream maker.
 5. Churn your ice cream according to your ice cream maker's instructions.
 6. Transfer ice cream to a pre-chilled container. Put container in freezer until
-   ice cream is firm
+   ice cream is firm.
 
 ## Draft notes
 
@@ -36,5 +36,5 @@ permalink: /PeppermintIceCream/
 - Is pre-chilling necessary?
 - Is food coloring necessary?
 - Butter fat content in heavy cream is 36% and 3.5% in whole milk. Ratio should
-  be 50/50 to acheive butter fat of 19.75% (Which is in the recommended
+  be 50/50 to achieve butter fat of 19.75% (Which is in the recommended
   12%-20%).

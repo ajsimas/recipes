@@ -16,5 +16,5 @@ permalink: /StrawberryLemonade/
 
 ## Steps
 
-1. Puree strawberries in water
-2. Combine ingredients in desired proportion
+1. Puree **strawberries** in **water**.
+2. Combine ingredients in desired proportion.

@@ -8,6 +8,8 @@ permalink: /FruitSalad/
 
 ## Ingredients
 
+### Fruit
+
 - 1 lb strawberries, chopped
 - 1 lb pineapple, chopped
 - 12 oz blueberries
@@ -24,9 +26,14 @@ permalink: /FruitSalad/
 
 ## Steps
 
+### Fruit
+
 1. Add all fruit to a mixing bowl.
-2. Whisk together **honey**, **lime zest**, and **lime juice**.
-3. Pour mixture over fruit and toss.
+
+### Honey Lime Dressing
+
+1. Whisk together **honey**, **lime zest**, and **lime juice**.
+2. Pour mixture over fruit and toss.
 
 ## Notes
 

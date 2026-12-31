@@ -20,13 +20,13 @@ permalink: /SloppyJoes/
 
 ## Steps
 
-1. Brown beef
-2. Mix together brown sugar, vinegar, and mustard.
-3. Add mixture, celery, onion, and ketchup to beef
-4. Add enough flour to achieve desired consistency
-5. Serve on buns
+1. Brown **beef**.
+2. Mix together **brown sugar**, **vinegar**, and **mustard**.
+3. Add mixture, **celery**, **onion**, and **ketchup** to beef.
+4. Add enough **flour** to achieve desired consistency.
+5. Serve on **buns**.
 
-### Notes
+## Notes
 
 - Prep time: 30 minutes
 - Cook time: 15 minutes

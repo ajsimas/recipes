@@ -8,7 +8,7 @@ permalink: /ChipotleChicken/
 
 ## Ingredients
 
-- 2 lbs chicken (thighs or breast)
+- 2 lb chicken (thighs or breast)
 - 3 tbsp olive oil
 - 4 chipotle peppers in adobo sauce
 - 2 tbsp ancho chili powder

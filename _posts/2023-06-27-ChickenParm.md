@@ -22,13 +22,14 @@ permalink: /ChickenParm/
 
 1. Preheat oven to 450° F.
 2. Pound **chicken** to a thickness of 0.5".
-3. Season chicken with salt/pepper.
+3. Season chicken with **salt/pepper**.
 4. Sprinkle **flour** over both sides of chicken.
 5. Beat **eggs** in bowl, set aside.
-6. Mix **bread crumbs** and **cups parmesan**.
+6. Mix **bread crumbs** and **parmesan**.
 7. Dip chicken in eggs, transfer to crumb mixture, let rest for 10 to 15
    minutes.
-8. Heat 0.5" olive oil to 350° F. Fry chicken until golden on both sides.
-9. Transfer chick to baking dish. Top each breast with 2 tbsp **tomato sauce**,
-   **mozzarella**, **basil**, extra **parmesan cheese**, and **olive oil**. 10.
-   Bake in oven for 15 to 20 minutes.
+8. Heat 0.5" **olive oil** to 350° F. Fry chicken until golden on both sides.
+9. Transfer chicken to baking dish. Top each breast with 2 tbsp **tomato
+   sauce**, **mozzarella**, **basil**, extra **parmesan cheese**, and **olive
+   oil**.
+10. Bake in oven for 15 to 20 minutes.

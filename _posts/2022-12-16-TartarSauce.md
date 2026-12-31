@@ -9,9 +9,9 @@ permalink: /TartarSauce/
 
 ## Ingredients
 
-- 6 Tbsp mayonnaise
-- 2 Tbsp capers, rinsed, drained, and chopped
-- 1 Tbsp sweet pickle relish
+- 6 tbsp mayonnaise
+- 2 tbsp capers, rinsed, drained, and chopped
+- 1 tbsp sweet pickle relish
 - 2 tsp sugar
 - 2 tsp dijon mustard
 
