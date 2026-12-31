@@ -1,6 +1,7 @@
 ---
 title: White Chicken Chili
 group: Mains
+tags: [chicken, instant-pot, one-pot]
 ---
 
 ## Ingredients

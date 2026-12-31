@@ -1,6 +1,7 @@
 ---
 title: Peppermint Ice Cream
 group: Desserts
+tags: [plan-ahead]
 draft: true
 ---
 

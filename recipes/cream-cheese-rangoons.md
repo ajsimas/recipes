@@ -1,6 +1,7 @@
 ---
 title: Cream Cheese Rangoons
 group: Sides
+tags: [asian, appetizer, deep-fried]
 ---
 
 ## Ingredients

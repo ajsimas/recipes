@@ -1,6 +1,7 @@
 ---
 title: Fruit Dip
 group: Sauces and dips
+tags: [appetizer, no-cook, plan-ahead]
 ---
 
 ## Ingredients

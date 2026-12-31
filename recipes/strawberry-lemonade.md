@@ -1,6 +1,7 @@
 ---
 title: Strawberry Lemonade
 group: Drinks
+tags: [no-cook]
 ---
 
 ## Ingredients

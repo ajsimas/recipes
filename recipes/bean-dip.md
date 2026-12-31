@@ -1,6 +1,7 @@
 ---
 title: Bean Dip
 group: Sauces and dips
+tags: [mexican, appetizer]
 ---
 
 ## Ingredients

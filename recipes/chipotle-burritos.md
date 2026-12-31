@@ -1,6 +1,7 @@
 ---
 title: Chipotle Burritos
 group: Mains
+tags: [mexican, chicken]
 ---
 
 ## Ingredients

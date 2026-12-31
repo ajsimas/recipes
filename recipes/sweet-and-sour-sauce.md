@@ -1,6 +1,7 @@
 ---
 title: Sweet and Sour Sauce
 group: Sauces and dips
+tags: [asian]
 ---
 
 ## Ingredients

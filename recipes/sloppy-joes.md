@@ -1,6 +1,7 @@
 ---
 title: Sloppy Joes
 group: Mains
+tags: [beef, one-pot]
 ---
 
 ## Ingredients

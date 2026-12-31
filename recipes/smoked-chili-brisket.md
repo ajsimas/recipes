@@ -1,6 +1,7 @@
 ---
 title: Smoked Chili (brisket)
 group: Mains
+tags: [beef, smoker, plan-ahead]
 ---
 
 ## Ingredients

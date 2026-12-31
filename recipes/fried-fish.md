@@ -1,6 +1,7 @@
 ---
 title: Fried Fish
 group: Mains
+tags: [deep-fried]
 ---
 
 ## Ingredients

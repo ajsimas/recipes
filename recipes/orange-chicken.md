@@ -1,6 +1,7 @@
 ---
 title: Orange Chicken
 group: Mains
+tags: [asian, chicken, deep-fried]
 ---
 
 ## Ingredients

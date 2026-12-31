@@ -1,6 +1,7 @@
 ---
 title: Pineapple Curry
 group: Mains
+tags: [asian, chicken, one-pot]
 ---
 
 ## Ingredients

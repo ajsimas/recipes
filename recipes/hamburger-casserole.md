@@ -1,6 +1,7 @@
 ---
 title: Hamburger Casserole
 group: Mains
+tags: [beef, one-pot]
 ---
 
 ## Ingredients

@@ -1,6 +1,7 @@
 ---
 title: Strawberry Shortcake Trifle
 group: Desserts
+tags: [plan-ahead]
 ---
 
 ## Ingredients

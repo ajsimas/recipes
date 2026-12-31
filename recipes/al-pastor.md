@@ -1,6 +1,7 @@
 ---
 title: Al Pastor
 group: Mains
+tags: [mexican, pork, plan-ahead]
 ---
 
 ## Ingredients

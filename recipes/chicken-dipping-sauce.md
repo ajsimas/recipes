@@ -1,6 +1,7 @@
 ---
 title: Chicken Dipping Sauce
 group: Sauces and dips
+tags: [no-cook]
 draft: true
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Dole Whip
 group: Desserts
+tags: [no-cook]
 ---
 
 ## Ingredients

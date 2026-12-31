@@ -1,6 +1,7 @@
 ---
 title: Coleslaw
 group: Sides
+tags: [no-cook]
 ---
 
 ## Ingredients

@@ -1,6 +1,7 @@
 ---
 title: Chicken Parm
 group: Mains
+tags: [chicken]
 ---
 
 ## Ingredients

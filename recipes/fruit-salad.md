@@ -1,6 +1,7 @@
 ---
 title: Fruit Salad
 group: Sides
+tags: [no-cook]
 ---
 
 ## Ingredients

@@ -1,6 +1,7 @@
 ---
 title: Corn Salsa
 group: Sauces and dips
+tags: [mexican, appetizer, no-cook]
 draft: true
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: Cinnamon Rolls
 group: Desserts
+tags: [breakfast]
 draft: true
 ---
 

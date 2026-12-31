@@ -1,6 +1,7 @@
 ---
 title: Tortillas
 group: Sides
+tags: [mexican]
 ---
 
 ## Ingredients

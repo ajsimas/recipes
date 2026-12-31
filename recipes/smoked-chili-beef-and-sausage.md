@@ -1,6 +1,7 @@
 ---
 title: Smoked Chili (beef and sausage)
 group: Mains
+tags: [beef, pork, smoker, plan-ahead]
 ---
 
 ## Ingredients

@@ -1,6 +1,7 @@
 ---
 title: Sweet Pork
 group: Mains
+tags: [mexican, pork, instant-pot, one-pot]
 ---
 
 ## Ingredients

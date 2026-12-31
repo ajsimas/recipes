@@ -1,6 +1,7 @@
 ---
 title: French Onion Dip
 group: Sauces and dips
+tags: [appetizer]
 ---
 
 ## Ingredients

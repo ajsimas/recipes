@@ -1,6 +1,7 @@
 ---
 title: Hibachi Mustard Sauce
 group: Sauces and dips
+tags: [asian, hibachi]
 ---
 
 ## Ingredients

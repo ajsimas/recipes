@@ -1,6 +1,7 @@
 ---
 title: Tartar Sauce
 group: Sauces and dips
+tags: [no-cook]
 ---
 
 ## Ingredients

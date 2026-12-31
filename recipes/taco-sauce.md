@@ -1,6 +1,7 @@
 ---
 title: Taco Sauce
 group: Sauces and dips
+tags: [mexican]
 ---
 
 ## Ingredients

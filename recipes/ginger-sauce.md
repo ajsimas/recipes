@@ -1,6 +1,7 @@
 ---
 title: Ginger Sauce
 group: Sauces and dips
+tags: [asian, hibachi, no-cook]
 ---
 
 ## Ingredients

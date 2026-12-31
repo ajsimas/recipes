@@ -1,6 +1,7 @@
 ---
 title: Chipotle Chicken
 group: Mains
+tags: [mexican, chicken, plan-ahead]
 ---
 
 ## Ingredients

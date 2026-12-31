@@ -1,6 +1,7 @@
 ---
 title: Hawaiian Teriyaki Sauce
 group: Sauces and dips
+tags: [asian]
 ---
 
 ## Ingredients
