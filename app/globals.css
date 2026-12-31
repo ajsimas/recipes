@@ -186,6 +186,11 @@ nav a {
   font: inherit;
 }
 
+/* Safari leaves room for an icon in front of the text. */
+.search input::-webkit-search-decoration {
+  appearance: none;
+}
+
 .search input::placeholder {
   color: var(--muted);
   opacity: 1;

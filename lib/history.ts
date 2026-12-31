@@ -12,8 +12,18 @@ export type Version = {
   recipe: Recipe;
 };
 
+const known = new Map<string, Version[]>();
+
 /** The versions of a recipe, newest first. The newest is the current one. */
 export function getVersions(slug: string): Version[] {
+  const versions = known.get(slug) ?? readVersions(slug);
+  // A build asks for the same versions for several pages, so remember them.
+  // `next dev` reads them every time, so that a new commit shows up.
+  if (process.env.NODE_ENV === "production") known.set(slug, versions);
+  return versions;
+}
+
+function readVersions(slug: string): Version[] {
   const file = `recipes/${slug}.md`;
   const commits = git(
     "log",

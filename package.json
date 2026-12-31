@@ -1,6 +1,7 @@
 {
   "name": "recipes",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/full-history.mjs && next build",
@@ -23,6 +24,5 @@
     "eslint-config-next": "^16.5.3",
     "prettier": "^3.10.3",
     "typescript": "^5.9.3"
-  },
-  "type": "module"
+  }
 }
