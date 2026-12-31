@@ -1,6 +1,16 @@
+/node_modules
+/.next
+/out
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
+.DS_Store
+.vscode/settings.json
+
+# Left over from the old Jekyll site
 _site
 .sass-cache
 .jekyll-cache
 .jekyll-metadata
 vendor
-.vscode/settings.json
