@@ -20,7 +20,7 @@ tags: [breakfast, bread-machine]
 ## Steps
 
 1. Add all ingredients to bread machine in the order listed.
-2. Select Cake (course 13 on the Zojirushi Virtuoso Plus) and Light crust. Press
+2. Select Cake (course 13 on the Zojirushi Virtuoso Plus) and Dark crust. Press
    Start.
 3. Scrape down the sides and corners at the add beep, ~16 minutes in. Press
    Start again.
