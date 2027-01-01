@@ -57,12 +57,16 @@ not make a new version.
 5. No amount when it is to taste or doesn't matter: "salt".
 6. Steps are short commands that start with a verb, about 10 words. Related
    actions share a step. Don't explain why.
-7. Say when something is done by how it looks or feels: "until golden brown".
-8. Ingredient names are bold in the steps.
-9. A recipe with several parts has the same subheadings (`### Sauce`) under
-   Ingredients and Steps.
-10. Every step ends with a period.
-11. Temperatures look like "350° F".
+7. Prep that is already in an ingredient is not a step: "0.5 cups butter,
+   melted" needs no step to melt the butter.
+8. Leave out what anyone who uses the appliance knows, such as checking a bread
+   machine's blades or keeping its lid closed.
+9. Say when something is done by how it looks or feels: "until golden brown".
+10. Ingredient names are bold in the steps.
+11. A recipe with several parts has the same subheadings (`### Sauce`) under
+    Ingredients and Steps.
+12. Every step ends with a period.
+13. Temperatures look like "350° F".
 
 ## Working on the site
 
